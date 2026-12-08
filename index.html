@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E7C86">
+<title>دورك · عيادة النيل التخصصية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-patient">
+<div class="wrap">
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">د</span>
+      <div class="brand-txt">
+        <strong id="clinicName">عيادة النيل التخصصية</strong>
+        <span id="clinicSub">نسخة تجريبية للعرض</span>
+      </div>
+    </div>
+    <span class="pill" id="conn">بيتصل…</span>
+  </header>
+
+  <section class="card hero" id="heroCard">
+    <div class="hero-label">الدور الحالي</div>
+    <div class="hero-num" id="curNum">—</div>
+    <div class="hero-chip" id="heroChip">الاستقبال بينادي</div>
+  </section>
+
+  <section class="card mine" id="mineCard">
+    <div class="mine-head">
+      <span class="mine-label">رقمك</span>
+      <button class="link-btn" id="changeNum">تغيير</button>
+    </div>
+    <div class="mine-num" id="myNum">—</div>
+    <div class="mine-msg" id="myMsg">جاري التحميل…</div>
+    <div class="bar"><i id="barFill"></i></div>
+    <div class="mine-meta">
+      <div><span>قبلك</span><b id="aheadNum">—</b></div>
+      <div><span>الانتظار المتوقع</span><b id="waitNum">—</b></div>
+    </div>
+  </section>
+
+  <section class="card ask" id="askCard" hidden>
+    <div class="ask-title">اكتب رقم دورك</div>
+    <p class="ask-sub">الرقم اللي خدته من الاستقبال، أو امسح الـQR اللي على التذكرة.</p>
+    <div class="ask-row">
+      <input id="askInput" type="number" inputmode="numeric" placeholder="مثال: 13" min="1">
+      <button class="btn primary" id="askBtn">عرض دوري</button>
+    </div>
+  </section>
+
+  <section class="card tips">
+    <div class="tip"><b>خلي الصفحة مفتوحة</b><span>الرقم بيتحدث لوحده أول ما دورك يقرب.</span></div>
+    <div class="tip"><b>الاستراحة</b><span>لو الدكتور وقف شوية، الوقت المتوقع بيتظبط تلقائي.</span></div>
+  </section>
+
+  <footer class="foot">
+    <span id="updated">آخر تحديث —</span>
+    <span class="dot">·</span>
+    <a href="staff.html">لوحة الاستقبال</a>
+  </footer>
+</div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
