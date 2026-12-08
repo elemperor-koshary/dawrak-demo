@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0E7C86">
+<title>لوحة الاستقبال · دورك</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-staff">
+<div class="wrap">
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo">د</span>
+      <div class="brand-txt">
+        <strong id="clinicName">عيادة النيل التخصصية</strong>
+        <span>لوحة الاستقبال</span>
+      </div>
+    </div>
+    <span class="pill" id="conn">بيتصل…</span>
+  </header>
+
+  <section class="card hero staff-hero">
+    <div class="hero-label">الدور الحالي</div>
+    <div class="hero-num" id="curNum">—</div>
+    <div class="hero-chip" id="heroChip">الاستقبال بينادي</div>
+    <div class="elapsed" id="elapsed">—</div>
+  </section>
+
+  <div class="actions">
+    <button class="btn primary big" id="btnNext">نادي التالي</button>
+    <button class="btn ghost big" id="btnPause">إيقاف مؤقت</button>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b id="stWait">—</b><span>في الانتظار</span></div>
+    <div class="stat"><b id="stServed">—</b><span>خلصوا النهاردة</span></div>
+    <div class="stat"><b id="stAvg">—</b><span>متوسط الحالة (د)</span></div>
+  </div>
+
+  <section class="card add">
+    <div class="row-head">إضافة مريض للطابور</div>
+    <div class="add-row">
+      <input id="addName" type="text" placeholder="اسم أو ملاحظة (اختياري)">
+      <button class="btn primary" id="btnAdd">أضف</button>
+    </div>
+    <div class="avg-row">
+      <span>متوسط وقت الحالة</span>
+      <div class="stepper">
+        <button id="avgMinus">−</button>
+        <b id="avgVal">6</b>
+        <button id="avgPlus">+</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="card list">
+    <div class="row-head">الطابور <span class="count" id="qCount">0</span></div>
+    <ul id="queue"></ul>
+    <div class="empty" id="emptyQueue" hidden>الطابور فاضي دلوقتي</div>
+  </section>
+
+  <section class="card qr">
+    <div class="row-head">QR للمريض</div>
+    <div class="qr-box" id="qrBox"></div>
+    <p class="qr-hint">اطبع الـQR على تذكرة أو حطه على الاستقبال، المريض يمسحه يشوف دوره.</p>
+    <div class="qr-link"><a id="patientLink" href="index.html" target="_blank">فتح صفحة المريض</a></div>
+  </section>
+
+  <footer class="foot">
+    <button class="link-btn danger" id="btnReset">تصفير اليوم</button>
+    <span class="dot">·</span>
+    <a href="index.html">صفحة المريض</a>
+  </footer>
+</div>
+<div class="toast" id="toast" hidden></div>
+<script src="config.js"></script>
+<script src="qrcode.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
